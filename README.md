@@ -48,5 +48,7 @@
   <p>© 2026 Laly 3D - Todos os direitos reservados</p>
 </footer>
 
+https://wa.me/5511947242669?text=Olá!%20Quero%20fazer%20uma%20encomenda%20de%20impressão%203D.
+
 </body>
 </html>
